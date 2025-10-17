@@ -1,5 +1,6 @@
 ### CollabBoard Application.
 # realtime draw shapes and chats. 
+# using websockets and nextjs prisma postgres
 # Turborepo starter
 
 This Turborepo starter is maintained by the Turborepo core team.
